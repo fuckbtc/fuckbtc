@@ -55,7 +55,7 @@
   <a href="https://www.youtube.com/channel/UCkNRCbmH66uDZjwWDh3wwEg" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="45" />
   </a>
-  <a href="https://discord.com/users/1292830405300453437" target="_blank">
+  <a href="https://discord.com/users/1477296262310133903" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="45" />
   </a>
 </div>
